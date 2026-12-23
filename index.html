@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIコンサルタント 12週間 学習プラン</title>
+<meta name="claude:search" content="Japanese-language 12-week study plan for becoming an AI consultant, with clickable links to ChatGPT, Claude and Manus courses. The learner opens a course, ticks it off and writes a short summary; progress is saved in their own browser. Shows the next task first, then weeks, weekly news links and courses for later. Like a course checklist or study tracker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0d0d0d,#f2f2f2);--mute:light-dark(#555,#b0b0b0);--line:light-dark(#d6d6d6,#383838);--m:#b8f5d0;--mi:#0b2a19;--btn:light-dark(#0d0d0d,#b8f5d0);--bi:light-dark(#fff,#0b2a19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans JP","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0;text-wrap:pretty}h1,h2,h3{line-height:1.25}a{color:inherit}
+.w{max-width:980px;margin:0 auto;padding:0 18px}
+.go{display:inline-flex;align-items:center;min-height:46px;padding:6px 18px;border-radius:10px;background:var(--btn);color:var(--bi);font-weight:700;font-size:16px;text-decoration:none}
+.go:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #1aa35c;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--m);color:var(--mi);padding:30px 0 34px;--btn:#0b2a19;--bi:#fff}
+header h1{font-size:20px;font-weight:700}
+.next{margin-top:22px;display:grid;gap:12px;justify-items:start}
+.next small{font-size:16px;font-weight:700}.next h2{font-size:clamp(30px,5vw,48px);font-weight:900;line-height:1.2}
+.next .go{min-height:54px;font-size:19px;padding:8px 24px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.bar{height:14px;border-radius:7px;background:rgba(11,42,25,.18);overflow:hidden;margin-top:28px}.bar i{display:block;height:100%;width:0;background:#0b2a19;transition:width .4s}
+.meta{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;margin-top:12px;font-weight:500;font-size:16px}
+.meta label{display:flex;gap:8px;align-items:center}.meta input{font:500 16px "Noto Sans JP",sans-serif;min-height:44px;padding:4px 10px;border:2px solid #0b2a19;border-radius:8px;background:#fff;color:#0b2a19;color-scheme:light}
+</style>
+<header><div class="w"><h1>AIコンサルタント 12週間 学習プラン</h1>
+<div class="next" id="next"></div>
+<div class="bar" role="progressbar" aria-label="進捗" aria-valuemin="0" aria-valuemax="100" id="pb"><i id="bar"></i></div>
+<div class="meta"><span id="prog">読み込み中…</span><label>開始日<input type="date" id="start" value="2026-12-21"></label><span id="save" role="status"></span></div>
+</div></header>
+<style>
+.how{padding:28px 0 6px}.how p{max-width:44em}
+.wk{padding:30px 0 4px}.wk h2{font-size:26px;font-weight:900;display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;border-bottom:3px solid var(--ink);padding-bottom:8px}.wk h2 span{font-size:16px;font-weight:500;color:var(--mute)}
+.t{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:2px 10px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.t input{appearance:none;width:30px;height:30px;margin:0;border:2.5px solid var(--ink);border-radius:8px;background:var(--bg);cursor:pointer;display:grid;place-items:center}
+.t input:checked{background:var(--m);border-color:#0b2a19}.t input:checked::after{content:"";width:8px;height:15px;border:solid #0b2a19;border-width:0 3.5px 3.5px 0;transform:rotate(45deg) translate(-1px,-2px)}
+.ck{min-height:44px;display:flex;align-items:flex-start;cursor:pointer}
+.t h3{font-size:19px;font-weight:700}.t.d h3{color:var(--mute);text-decoration:line-through}
+.t p{font-size:16px;color:var(--mute)}.t .row{justify-content:flex-end;max-width:420px}
+details.n{grid-column:2/-1}details.n summary{cursor:pointer;font-size:16px;font-weight:500;min-height:40px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px;width:max-content;max-width:100%}
+textarea{width:100%;min-height:110px;font:16px/1.6 "Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:10px;padding:12px;resize:vertical}
+@media(max-width:680px){.t{grid-template-columns:40px minmax(0,1fr)}.t .row{grid-column:2;justify-content:flex-start;max-width:none;margin-top:8px}}
+</style>
+<main class="w">
+<section class="how"><p>黒いボタンを押すと、コースが新しいタブで開きます。終わったらこのページに戻ってチェックを入れ、ひとこと感想を書きましょう。英語のコースは、Chromeで右クリック→「日本語に翻訳」で読めます。チェックとメモは、このブラウザの中だけに保存されます（他の人には見えません）。</p></section>
+<div id="weeks"></div>
+<section class="wk" id="news"><h2>毎週のニュース<span>3週目から、週30分</span></h2><div id="newsl"></div></section>
+<section class="wk"><h2>12週のあとで学ぶもの<span>今は見なくてOK</span></h2><div id="laterl"></div></section>
+<style>.rules{padding:30px 0 60px}.rules h2{font-size:26px;font-weight:900;margin-bottom:10px}.rules li{margin-bottom:8px}.rules ul{padding-left:22px;margin:0}</style>
+<section class="rules"><h2>始める前に</h2><ul>
+<li>Claude と ChatGPT は、対応している国・地域でだけ使えます（日本は対応）。非対応の地域から VPN で使うことはできません。</li>
+<li>会社の名義で使う場合、中国本土・香港など非対応の地域で設立された会社や、その地域の人が支配する会社は利用できません。</li>
+<li>練習では、お客様の個人情報や社外秘の資料を入力しないでください。</li>
+<li>修了バッジは公的な資格ではありません。外部には「○○コース修了」と書きましょう。</li></ul></section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),A="https://academy.claude.com/ja/",O="https://academy.openai.com/public/courses/",M="https://academy.manus.im/courses/",Z="英語（翻訳して読めます）",J="日本語";
+const CG=["ChatGPT を開く","https://chatgpt.com/"],CL=["Claude を開く","https://claude.ai/"],MN=["Manus を開く","https://manus.im/"];
+const c=(id,t,p,h,l,d,u)=>({id,t,p,h,l,d,u:[["コースを開く",u]]});
+const up=w=>({id:"w"+w+"-news",t:"3社の最新ニュースを30分チェック",p:"共通",h:.5,l:"日本語・英語",d:"気づいたことを3行メモ",u:[["ニュース一覧へ","#news"]]});
+const W=[
+[{id:"w1-rule",t:"利用できる条件を確認する",p:"共通",h:1,l:"英語・日本語",d:"どの名義（個人・会社）で学び、仕事を受けるかを書く",u:[["Claude 対応地域","https://www.anthropic.com/supported-countries"],["ChatGPT 対応地域","https://help.openai.com/ja-jp/articles/7947663-chatgpt-supported-countries"]]},
+{id:"w1-acct",t:"3つのアカウントを作る",p:"共通",h:1,l:"日本語の画面",d:"3つともログインでき、画面が日本語になっている",u:[CL,CG,MN]},
+c("w1-found","AIの基礎（AI Foundations）","ChatGPT",1.25,Z,"修了し、テストで80%以上",O+"ai-foundations-juzjs"),
+{id:"w1-target",t:"お客様にしたい業種を1つ決める",p:"実践",h:1,l:"",d:"業種を1つと、その業種のよくある悩みを3つ書く",u:[]}],
+[c("w2-101","Claude 101","Claude",2.5,J,"Project を1つ作り、資料を入れる",A+"courses/claude-101")],
+[c("w3-flu","AI活用力：フレームワーク&基礎","Claude",4,J,"テストを終え、自分の言葉で5行まとめる",A+"courses/ai-fluency-framework-foundations"),up(3)],
+[c("w4-cap","AIの能力と限界","Claude",3.5,J,"AIをそのまま信じてはいけない場面を5つ書く",A+"courses/ai-capabilities-and-limitations"),c("w4-manus","Manus 入門","Manus",2,Z,"Manus で調査スライドを1つ作る",M+"manus-fundamentals-68d559612e2bdfc6f21d9f91"),up(4)],
+[c("w5-app","AI活用の基礎（Applied AI）","ChatGPT",1.5,Z,"くり返し使える手順と確認ポイントを1つ書く",O+"applied-ai-foundations-hgk7r"),{id:"w5-hw1",t:"課題1：同じ仕事を3つのツールでやって比べる",p:"課題",h:4,l:"",d:"品質・速さ・費用の比較表（1ページ）",u:[CL,CG,MN]},up(5)],
+[c("w6-sb","中小企業のためのAI活用力","Claude",3.5,J,"お客様を診断するときの質問を10個まとめる",A+"courses/ai-fluency-for-small-businesses"),c("w6-cow","Claude Cowork 入門","Claude",2.5,J+"・有料プランが必要","Claude で実際のファイル作業を1つ終える",A+"courses/introduction-to-claude-cowork"),up(6)],
+[c("w7-code","Claude Code 101","Claude",1.5,J,"何ができるかを説明できる",A+"courses/claude-code-101"),c("w7-skill","エージェントスキル入門（Agent Skills）","Claude",1,J,"自分のスキルを1つ書く",A+"courses/introduction-to-agent-skills"),c("w7-agent","エージェントとワークフロー","ChatGPT",1.5,Z,"課題2の流れを図にし、人が確認する所に印をつける",O+"agents-and-workflows-bieml"),up(7)],
+[c("w8-manus","Manus 中級","Manus",2,Z,"くり返し使える Playbook を1つ作る",M+"manus-intermediate-69162fd129257b9013e7fa55"),{id:"w8-hw2",t:"課題2：実際の仕事を1つ自動化する",p:"課題",h:4,l:"",d:"動く状態にし、前と後でかかる時間を記録する",u:[MN,CL]},up(8)],
+[c("w9-lead","AIリーダーシップ（AI Leadership）","ChatGPT",2,Z,"AI導入ロードマップの下書き（1ページ）",O+"ai-leadership-kaf7k"),c("w9-build","つくる人のためのAI活用力","Claude",3,J,"課題3の提案書の骨組み",A+"courses/ai-fluency-for-builders"),up(9)],
+[{id:"w10-hw3",t:"課題3（前半）：自社の現状・課題・解決案",p:"課題",h:5,l:"",d:"診断の部分を書き終える",u:[["参考コース",A+"courses/ai-fluency-for-small-businesses"]]},up(10)],
+[{id:"w11-hw3",t:"課題3（後半）：効果・リスク・ロードマップ",p:"課題",h:5,l:"",d:"人に見せられる提案書が完成",u:[["参考コース",A+"courses/ai-fluency-for-small-businesses"]]},up(11)],
+[{id:"w12-port",t:"実績まとめと1ページの自己紹介を作る",p:"実践",h:3,l:"",d:"そのままお客様に送れる資料",u:[CL]},{id:"w12-meet",t:"知り合いの会社3社に無料診断を提案する",p:"実践",h:2,l:"",d:"少なくとも1社と日時を決める",u:[]},up(12)]];
+const N=[["Claude 更新履歴","毎週・新機能","https://claude.com/changelog"],["Anthropic ニュース","毎週・新モデルや方針","https://www.anthropic.com/news"],["OpenAI ニュース","毎週・新モデルや事例","https://openai.com/ja-JP/news/"],["Manus ブログ","毎週・日本語","https://manus.im/ja/blog"],["Claude Academy","毎月・新しいコース",A],["OpenAI Academy","毎月・日本語","https://openai.com/ja-JP/academy/"],["Manus Academy","毎月・新しいコース","https://academy.manus.im/"]];
+const L=[["AIの基礎（ガイド）","日本語・基礎を補いたいとき","https://openai.com/ja-JP/academy/ai-fundamentals/"],["ChatGPT 入門（ガイド）","日本語・基礎を補いたいとき","https://openai.com/ja-JP/academy/using-chatgpt/"],["仕事で ChatGPT を使う","日本語・提案書で事例を探すとき","https://openai.com/ja-JP/academy/chatgpt-for-work/"],["Model Context Protocol 入門","Python と API の知識が必要",A+"courses/introduction-to-model-context-protocol"],["Manus 上級","メール連携や大量処理が必要になったら",M+"manus-advanced-6917435629257b9013ecd794"],["Manus ビジネス分析","Manus 上級のあとで",M+"manus-for-business-analysts-6929fb42f918f9c55ddbf38b"],["人とエージェントのチーム","チームで使うお客様ができたら",A+"courses/building-effective-human-agent-teams"],["Manus チームでの使い方","Manus のチームプランが必要",M+"working-in-manus-as-a-team-6a5daf6bdffae1c9575c1af4"],["Claude 公式認定","パートナー企業のメンバーのみ受験可","https://claude.com/resources/articles/four-role-based-claude-certifications"],["OpenAI 認定コース","知っておく程度でOK","https://openai.com/index/openai-certificate-courses"]];
+const all=W.flat(),K="aiplan-ja-v1";
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+let st={start:today(),t:{}},canSave=true;
+try{const v=JSON.parse(localStorage.getItem(K)||"null");if(v&&v.t)st=v}catch(e){canSave=false}
+const S=st.t;
+const say=t=>$("save").textContent=t;
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st));say("保存しました")}catch(e){say("このブラウザでは保存できません（表示はできます）")}};
+const btn=u=>u.map(x=>`<a class="go" href="${x[1]}"${x[1][0]=="#"?"":' target="_blank" rel="noopener"'}>${x[0]}</a>`).join("");
+$("weeks").innerHTML=W.map((ts,i)=>`<section class="wk"><h2>${i+1}週目<span data-w="${i}"></span><span>${ts.reduce((a,t)=>a+t.h,0)} 時間</span></h2>${ts.map(t=>`<div class="t" id="${t.id}"><label class="ck"><input type="checkbox" data-c="${t.id}" aria-label="完了：${t.t}"></label><div><h3>${t.t}</h3><p>${[t.p,t.h+" 時間",t.l].filter(Boolean).join(" · ")}</p><p>終わりの目安：${t.d}</p></div><div class="row">${btn(t.u)}</div><details class="n"><summary>メモを書く</summary><textarea data-n="${t.id}" id="n-${t.id}" maxlength="4000" aria-label="${t.t}のメモ" placeholder="学んだことを自分の言葉でひとこと"></textarea></details></div>`).join("")}</section>`).join("");
+const simple=a=>a.map(x=>`<div class="t" style="grid-template-columns:minmax(0,1fr) auto"><div><h3>${x[0]}</h3><p>${x[1]}</p></div><div class="row" style="margin:0;grid-column:auto">${btn([["開く",x[2]]])}</div></div>`).join("");
+$("newsl").innerHTML=simple(N);$("laterl").innerHTML=simple(L);
+const paint=()=>{
+ const done=all.filter(t=>S[t.id]?.done),h=done.reduce((a,t)=>a+t.h,0),tot=all.reduce((a,t)=>a+t.h,0),p=Math.round(done.length/all.length*100);
+ for(const t of all){const e=$(t.id),d=!!S[t.id]?.done;e.classList.toggle("d",d);e.querySelector("input").checked=d;const n=$("n-"+t.id),v=S[t.id]?.note||"";if(document.activeElement!==n&&n.value!==v){n.value=v;if(v)n.closest("details").open=true}}
+ $("bar").style.width=p+"%";$("pb").setAttribute("aria-valuenow",p);$("prog").textContent=`完了 ${done.length} / ${all.length} 項目・${h} / ${tot} 時間`;
+ const n=all.find(t=>!S[t.id]?.done),k=n?.id||"end";
+ if($("next").dataset.k!==k){$("next").dataset.k=k;$("next").innerHTML=n?`<small>次にやること · ${W.findIndex(w=>w.includes(n))+1}週目 · ${n.h} 時間</small><h2>${n.t}</h2><p>終わりの目安：${n.d}</p><div class="row">${btn(n.u)||`<a class="go" href="#${n.id}">書きに行く</a>`}</div>`:`<h2>全部完了です。おめでとうございます！</h2>`}
+ const [y,m,d]=st.start.split("-").map(Number);document.querySelectorAll("[data-w]").forEach(e=>{const f=j=>{const q=new Date(y,m-1,d+j);return q.getMonth()+1+"/"+q.getDate()},i=+e.dataset.w*7;e.textContent=f(i)+" – "+f(i+6)});
+ if(document.activeElement!==$("start"))$("start").value=st.start;
+};
+const tm={};
+document.addEventListener("change",e=>{const i=e.target.dataset.c;
+ if(i){const done=e.target.checked;S[i]={...S[i],done,date:done?today():""};paint();save()}
+ if(e.target.id==="start"&&/^\d{4}-\d\d-\d\d$/.test(e.target.value)){st.start=e.target.value;paint();save()}});
+document.addEventListener("input",e=>{const i=e.target.dataset.n;if(!i)return;S[i]={...S[i],note:e.target.value};clearTimeout(tm[i]);tm[i]=setTimeout(save,700)});
+paint();if(!canSave)say("このブラウザでは保存できません（表示はできます）");
+}
+</script>
+</body>
+</html>
